@@ -23,7 +23,6 @@ def solution(A):
             # sum is too positive, a smaller right number will bring it closer to 0
             right -= 1
         else:
-            # can't do better than 0
             return 0
 
     return best
