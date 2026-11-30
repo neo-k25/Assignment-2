@@ -3,7 +3,6 @@
 # largest block sum is as small as possible. Return that smallest largest sum.
 
 def can_split(A, K, limit):
-    # greedy check: can we fit A into at most K blocks where no block sum is above limit?
     blocks = 1
     current = 0
     for x in A:
